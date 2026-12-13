@@ -2,8 +2,8 @@
 
 > Turn lecture PDFs, Word documents, Markdown, or raw study notes into structured, anti-cheat practice tests, confidence-weighted diagnostics, and spaced-repetition flashcards.
 
-- **Live Demo (Vercel):** [Live Demo (Vercel)](https://your-quizforge-app.vercel.app)
-- **Backend Health Endpoint (Render):** [Backend Health Endpoint (Render)](https://your-quizforge-api.onrender.com/api/health)
+- **Live Demo (Vercel):** [Live Demo (Vercel)](https://quizforge-bice.vercel.app)
+- **Backend Health Endpoint (Render):** [Backend Health Endpoint (Render)](https://quizforge-m1si.onrender.com/api/health)
 
 ---
 
